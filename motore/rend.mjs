@@ -3,7 +3,7 @@ import { spawn } from "child_process";
 import fs from "fs";
 const v = Number(process.argv[2]), FPS = 30, D = 20.5;
 const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-await p.goto(`file:///home/claude/serie/engine.html?v=${v}`); await p.waitForTimeout(300);
+await p.goto(`file://${process.cwd()}/engine.html?v=${v}`); await p.waitForTimeout(300);
 fs.writeFileSync(`out/ev_${v}.json`, JSON.stringify(await p.evaluate(() => events())));
 const tmp = `out/tmp_${v}.mp4`;
 const ff = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", String(FPS), tmp], { stdio: ["pipe", "inherit", "inherit"] });

@@ -1,16 +1,137 @@
 [
- {"day":"2026-12-07","file":"01-clienti-di-notte","hook":"Le clienti ti scrivono alle 23:47 e tu rispondi la mattina dopo? 😬","body":"Con GlowTech, il gestionale per parrucchieri ed estetiste, Nova risponde su WhatsApp in 5 secondi e mette l'appuntamento in agenda. Anche di notte.","tags":"#prenotazioniwhatsapp #receptionistai","yt":"Gestionale parrucchieri: Nova risponde su WhatsApp anche alle 23:47 #shorts","tt":"Le clienti ti scrivono alle 23:47?"},
- {"day":"2026-12-08","file":"02-receptionist-1500","hook":"Una receptionist costa 1.500 € al mese. Nova costa 69 €. 🤯","body":"È la receptionist AI di GlowTech: risponde 24 ore su 24, 7 giorni su 7, in 5 lingue. E non va mai in ferie.","tags":"#receptionist #costisalone","yt":"Receptionist per parrucchieri a 69 € al mese? Ecco Nova #shorts","tt":"Receptionist a 1.500 € o Nova a 69 €?"},
- {"day":"2026-12-09","file":"03-clienti-che-non-vengono","hook":"Quanti soldi perdi con le clienti che non si presentano? 💸","body":"GlowTech manda il promemoria su WhatsApp: la cliente conferma con un tocco e, se non può venire, Nova sposta l'appuntamento. Zero buchi in agenda.","tags":"#agendaonline #promemoriawhatsapp","yt":"Clienti che non si presentano? Promemoria WhatsApp automatico per saloni #shorts","tt":"Clienti che non si presentano?"},
- {"day":"2026-12-10","file":"11-buoni-regalo-natale","hook":"A Natale ti chiedono buoni regalo? 🎁","body":"Con GlowTech crei buoni con QR, li mandi su WhatsApp e sai sempre quanto resta da usare. Anche pacchetti sposa e abbonamenti.","tags":"#buoniregalo #natale","yt":"Buoni regalo per parrucchieri con QR code: Natale senza bigliettini #shorts","tt":"Buoni regalo di Natale per il salone"},
- {"day":"2026-12-11","file":"05-vocali-whatsapp","hook":"Ti mandano un vocale da 2 minuti mentre hai le mani nel colore? 🎙️","body":"Nova di GlowTech ascolta i vocali WhatsApp, capisce cosa vuole la cliente e prenota da sola.","tags":"#vocaliwhatsapp #prenotazioniwhatsapp","yt":"Vocali WhatsApp delle clienti? Nova li ascolta e prenota per il tuo salone #shorts","tt":"Vocale da 2 minuti? Ci pensa Nova"},
- {"day":"2026-12-12","file":"07-promo-whatsapp","hook":"Mandi ancora le promo una per una su WhatsApp? 📲","body":"Con GlowTech, Nova scrive la promo, tu la mandi a tutte le clienti con un tocco e loro prenotano direttamente dal messaggio.","tags":"#marketingparrucchieri #whatsappmarketing","yt":"Promo WhatsApp a tutte le clienti con un tocco: marketing per parrucchieri #shorts","tt":"Promo WhatsApp con un tocco"},
- {"day":"2026-12-13","file":"04-clienti-straniere","hook":"Una cliente ti scrive in inglese e non sai cosa rispondere? 🌍","body":"Nova di GlowTech risponde nella lingua della cliente (inglese, francese, spagnolo e altre) e la mette in agenda.","tags":"#clientistraniere #turismo","yt":"Clienti straniere? Nova risponde in 5 lingue per il tuo salone #shorts","tt":"Cliente straniera? Nova parla la sua lingua"},
- {"day":"2026-12-14","file":"06-scontrino-medio","hook":"Il tuo scontrino medio è fermo da anni? 📈","body":"GlowTech legge i tuoi incassi e Nova ti dice cosa proporre a ogni cliente: un gloss, una maschera, il trattamento giusto.","tags":"#scontrinomedio #consulenzasalone","yt":"Come alzare lo scontrino medio del salone con i consigli di Nova #shorts","tt":"Alza lo scontrino medio del salone"},
- {"day":"2026-12-15","file":"13-tempi-di-posa","hook":"Mentre il colore è in posa, tu aspetti? ⏳","body":"GlowTech conosce i tempi di posa e Nova incastra un taglio veloce nel frattempo. Più clienti nella stessa giornata.","tags":"#colorazione #agendaparrucchiere","yt":"Tempi di posa: incastra un taglio mentre il colore lavora #shorts","tt":"Tempi di posa: non restare fermo"},
- {"day":"2026-12-16","file":"08-cosa-pubblico","hook":"Non sai cosa pubblicare oggi sui social del salone? 🤔","body":"Nova di GlowTech ti prepara il piano della settimana, ti dice quando pubblicare e ti porta verso il tuo obiettivo di follower.","tags":"#socialmediamanager #instagramparrucchieri","yt":"Cosa pubblicare sui social del salone? Il piano lo fa Nova #shorts","tt":"Cosa pubblicare oggi? Te lo dice Nova"},
- {"day":"2026-12-17","file":"09-pubblicita-meta","hook":"Spendi in pubblicità e non arriva nessuno? 🎯","body":"Nova di GlowTech prepara la campagna Meta per le persone vicino al tuo salone. Resta in bozza: la attivi tu.","tags":"#metaads #pubblicitalocale","yt":"Pubblicità Facebook e Instagram per parrucchieri fatta bene #shorts","tt":"Pubblicità per il salone fatta bene"},
- {"day":"2026-12-18","file":"10-vetrina-online","hook":"Il tuo salone non ha ancora un sito? 💻","body":"Con GlowTech hai la vetrina online gratis: prenotazioni, tasto WhatsApp e prodotti in vendita.","tags":"#sitoparrucchiere #vetrinaonline","yt":"Sito per parrucchieri gratis con prenotazioni e prodotti online #shorts","tt":"Il tuo salone online in un minuto"},
- {"day":"2026-12-19","file":"12-hey-nova","hook":"E se il gestionale ti rispondesse a voce? 🗣️","body":"Ti presento Hey Nova: le chiedi com'è andata la giornata, ti dà i numeri e ti propone cosa fare.","tags":"#assistentevocale #intelligenzaartificiale","yt":"Hey Nova: il gestionale per parrucchieri che ti risponde a voce #shorts","tt":"Hey Nova, com'è andata oggi?"},
- {"day":"2026-12-20","file":"14-tutto-in-uno","hook":"5 app diverse per gestire il salone? 🤯","body":"Agenda, WhatsApp, promo, social, incassi e magazzino: con GlowTech è tutto in un posto solo, con Nova dentro. Pensato da un parrucchiere.","tags":"#softwaresalone #tuttoinuno","yt":"Il gestionale per parrucchieri ed estetiste tutto in uno: GlowTech #shorts","tt":"Tutto il salone in un'app sola"}
+ {
+  "day": "2026-12-07",
+  "file": "01-clienti-di-notte",
+  "hook": "Le clienti ti scrivono alle 23:47 e tu rispondi la mattina dopo? 😬",
+  "body": "Con GlowTech, il gestionale per parrucchieri ed estetiste, Nova risponde su WhatsApp in 5 secondi e mette l'appuntamento in agenda. Anche di notte.",
+  "tags": "#prenotazioniwhatsapp #receptionistai",
+  "yt": "Gestionale parrucchieri: Nova risponde su WhatsApp anche alle 23:47 #shorts",
+  "tt": "Le clienti ti scrivono alle 23:47?"
+ },
+ {
+  "day": "2026-12-08",
+  "file": "02-receptionist-1500",
+  "hook": "Una receptionist costa 1.500 € al mese. Nova costa 69 €. 🤯",
+  "body": "È la receptionist AI di GlowTech: risponde 24 ore su 24, 7 giorni su 7, in 5 lingue. E non va mai in ferie.",
+  "tags": "#receptionist #costisalone",
+  "yt": "Receptionist per parrucchieri a 69 € al mese? Ecco Nova #shorts",
+  "tt": "Receptionist a 1.500 € o Nova a 69 €?"
+ },
+ {
+  "day": "2026-12-09",
+  "file": "03-clienti-che-non-vengono",
+  "hook": "Quanti soldi perdi con le clienti che non si presentano? 💸",
+  "body": "GlowTech manda il promemoria su WhatsApp: la cliente conferma con un tocco e, se non può venire, Nova sposta l'appuntamento. Zero buchi in agenda.",
+  "tags": "#agendaonline #promemoriawhatsapp",
+  "yt": "Clienti che non si presentano? Promemoria WhatsApp automatico per saloni #shorts",
+  "tt": "Clienti che non si presentano?"
+ },
+ {
+  "day": "2026-12-10",
+  "file": "11-buoni-regalo-natale",
+  "hook": "A Natale ti chiedono buoni regalo? 🎁",
+  "body": "Con GlowTech crei buoni con QR, li mandi su WhatsApp e sai sempre quanto resta da usare. Anche pacchetti sposa e abbonamenti.",
+  "tags": "#buoniregalo #natale",
+  "yt": "Buoni regalo per parrucchieri con QR code: Natale senza bigliettini #shorts",
+  "tt": "Buoni regalo di Natale per il salone"
+ },
+ {
+  "day": "2026-12-11",
+  "file": "05-vocali-whatsapp",
+  "hook": "Ti mandano un vocale da 2 minuti mentre hai le mani nel colore? 🎙️",
+  "body": "Nova di GlowTech ascolta i vocali WhatsApp, capisce cosa vuole la cliente e prenota da sola.",
+  "tags": "#vocaliwhatsapp #prenotazioniwhatsapp",
+  "yt": "Vocali WhatsApp delle clienti? Nova li ascolta e prenota per il tuo salone #shorts",
+  "tt": "Vocale da 2 minuti? Ci pensa Nova"
+ },
+ {
+  "day": "2026-12-12",
+  "file": "07-promo-whatsapp",
+  "hook": "Mandi ancora le promo una per una su WhatsApp? 📲",
+  "body": "Con GlowTech, Nova scrive la promo, tu la mandi a tutte le clienti con un tocco e loro prenotano direttamente dal messaggio.",
+  "tags": "#marketingparrucchieri #whatsappmarketing",
+  "yt": "Promo WhatsApp a tutte le clienti con un tocco: marketing per parrucchieri #shorts",
+  "tt": "Promo WhatsApp con un tocco"
+ },
+ {
+  "day": "2026-12-13",
+  "file": "04-clienti-straniere",
+  "hook": "Una cliente ti scrive in inglese e non sai cosa rispondere? 🌍",
+  "body": "Nova di GlowTech risponde nella lingua della cliente (inglese, francese, spagnolo e altre) e la mette in agenda.",
+  "tags": "#clientistraniere #turismo",
+  "yt": "Clienti straniere? Nova risponde in 5 lingue per il tuo salone #shorts",
+  "tt": "Cliente straniera? Nova parla la sua lingua"
+ },
+ {
+  "day": "2026-12-14",
+  "file": "06-scontrino-medio",
+  "hook": "Il tuo scontrino medio è fermo da anni? 📈",
+  "body": "GlowTech legge i tuoi incassi e Nova ti dice cosa proporre a ogni cliente: un gloss, una maschera, il trattamento giusto.",
+  "tags": "#scontrinomedio #consulenzasalone",
+  "yt": "Come alzare lo scontrino medio del salone con i consigli di Nova #shorts",
+  "tt": "Alza lo scontrino medio del salone"
+ },
+ {
+  "day": "2026-12-15",
+  "file": "13-tempi-di-posa",
+  "hook": "Mentre il colore è in posa, tu aspetti? ⏳",
+  "body": "GlowTech conosce i tempi di posa e Nova incastra un taglio veloce nel frattempo. Più clienti nella stessa giornata.",
+  "tags": "#colorazione #agendaparrucchiere",
+  "yt": "Tempi di posa: incastra un taglio mentre il colore lavora #shorts",
+  "tt": "Tempi di posa: non restare fermo"
+ },
+ {
+  "day": "2026-12-16",
+  "file": "08-cosa-pubblico",
+  "hook": "Non sai cosa pubblicare oggi sui social del salone? 🤔",
+  "body": "Nova di GlowTech ti prepara il piano della settimana, ti dice quando pubblicare e ti porta verso il tuo obiettivo di follower.",
+  "tags": "#socialmediamanager #instagramparrucchieri",
+  "yt": "Cosa pubblicare sui social del salone? Il piano lo fa Nova #shorts",
+  "tt": "Cosa pubblicare oggi? Te lo dice Nova"
+ },
+ {
+  "day": "2026-12-17",
+  "file": "09-pubblicita-meta",
+  "hook": "Spendi in pubblicità e non arriva nessuno? 🎯",
+  "body": "Nova di GlowTech prepara la campagna Meta per le persone vicino al tuo salone. Resta in bozza: la attivi tu.",
+  "tags": "#metaads #pubblicitalocale",
+  "yt": "Pubblicità Facebook e Instagram per parrucchieri fatta bene #shorts",
+  "tt": "Pubblicità per il salone fatta bene"
+ },
+ {
+  "day": "2026-12-18",
+  "file": "10-vetrina-online",
+  "hook": "Il tuo salone non ha ancora un sito? 💻",
+  "body": "Con GlowTech hai la vetrina online gratis: prenotazioni, tasto WhatsApp e prodotti in vendita.",
+  "tags": "#sitoparrucchiere #vetrinaonline",
+  "yt": "Sito per parrucchieri gratis con prenotazioni e prodotti online #shorts",
+  "tt": "Il tuo salone online in un minuto"
+ },
+ {
+  "day": "2026-12-19",
+  "file": "12-hey-nova",
+  "hook": "E se il gestionale ti rispondesse a voce? 🗣️",
+  "body": "Ti presento Hey Nova: le chiedi com'è andata la giornata, ti dà i numeri e ti propone cosa fare.",
+  "tags": "#assistentevocale #intelligenzaartificiale",
+  "yt": "Hey Nova: il gestionale per parrucchieri che ti risponde a voce #shorts",
+  "tt": "Hey Nova, com'è andata oggi?"
+ },
+ {
+  "day": "2026-12-20",
+  "file": "14-tutto-in-uno",
+  "hook": "5 app diverse per gestire il salone? 🤯",
+  "body": "Agenda, WhatsApp, promo, social, incassi e magazzino: con GlowTech è tutto in un posto solo, con Nova dentro. Pensato da un parrucchiere.",
+  "tags": "#softwaresalone #tuttoinuno",
+  "yt": "Il gestionale per parrucchieri ed estetiste tutto in uno: GlowTech #shorts",
+  "tt": "Tutto il salone in un'app sola"
+ },
+ {
+  "day": "",
+  "file": "15-quanti-soldi-ti-fa-fare",
+  "hook": "Quanti soldi ti fa perdere il tuo gestionale? 💸",
+  "body": "Clienti che scrivono di notte, appuntamenti saltati, tempi di posa vuoti, scontrino basso: ogni mese sono soldi persi. GlowTech con Nova li recupera: fino a 2.520 € al mese su un salone medio (stima), a 69 € al mese. Commenta NOVA e ti mando la demo gratuita.",
+  "tags": "#parrucchieri #gestionalesalone #saloneparrucchiere #esteticista #glowtech",
+  "yt": "Quanti soldi ti fa perdere il tuo gestionale? GlowTech per parrucchieri #shorts",
+  "tt": "Quanti soldi ti fa perdere il tuo gestionale? 💸"
+ }
 ]

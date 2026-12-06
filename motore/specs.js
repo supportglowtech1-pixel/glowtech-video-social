@@ -177,4 +177,27 @@ const SPECS = [
     { at: 2.7, icon: '▣', label: 'Magazzino e vetrina', title: 'Prodotti venduti anche online', side: '✓' } ] },
   caps: ['Tutto in [un solo posto]', 'con [Nova] dentro', 'pensato da un [parrucchiere]'],
   cta: { title: 'Un gestionale,\n[zero pensieri]' } },
+
+// 15 ─ Quanti soldi ti fa fare (montaggio veloce delle funzioni)
+{ slug: '15-quanti-soldi-ti-fa-fare', mode: 'montage',
+  hook: 'Quanti soldi\nti fa [perdere]\nil tuo gestionale?',
+  hookSub: 'ogni mese · te lo dimostro in [15 secondi] 👇',
+  lost: 2520,
+  bridge: 'Ecco cosa fa\n[GlowTech]',
+  features: [
+    { icon: '💬', title: 'Risponde su\n[WhatsApp] H24', line: 'Le clienti prenotano anche alle [23:47]', euro: 480 },
+    { icon: '✅', title: 'Promemoria\ncon [CONFERMO]', line: 'Meno clienti che [non si presentano]', euro: 360 },
+    { icon: '⏱️', title: 'Incastra nei\n[tempi di posa]', line: 'Un taglio mentre il colore [lavora]', euro: 300 },
+    { icon: '📈', title: 'Alza lo\n[scontrino]', line: 'Nova ti dice cosa [proporre] a ogni cliente', euro: 420 },
+    { icon: '📣', title: 'Promo WhatsApp\nin [1 tocco]', line: 'Riempie i [giorni vuoti]', euro: 350 },
+    { icon: '📞', title: 'Risponde al\n[telefono]', line: 'Nova Voice, anche [mentre tagli]', euro: 290 },
+    { icon: '🌍', title: 'Parla\n[5 lingue]', line: 'Turiste e clienti [straniere]', euro: 140 },
+    { icon: '🛍️', title: 'Vetrina\n[online]', line: 'Vendi prodotti anche a [salone chiuso]', euro: 180 },
+  ],
+  totalLabel: 'Con GlowTech recuperi fino a',
+  price: '69 €',
+  totalChips: ['Si ripaga in meno di 1 giorno'],
+  note: 'stima su un salone medio · dati di esempio',
+  cta: { title: 'Quanto stai\n[perdendo] tu?' } },
 ];
+

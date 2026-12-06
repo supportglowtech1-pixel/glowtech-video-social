@@ -242,6 +242,7 @@ function ctaScene(t, s) {
     <div style="margin-top:28px;font-size:38px;font-weight:700;letter-spacing:.04em;color:#eef2ff">glowtech.it</div></div>`;
 }
 function frame(s, t) {
+  if (s.mode === 'montage') return montageFrame(s, t);
   let out = '';
   if (t < 7.9) out += `<div class="L">${classicScene(t, s)}</div>`;
   const gtOp = seg(t, 7.6, 8.1) * (1 - seg(t, T.cta - .1, T.cta + .2));
@@ -252,6 +253,7 @@ function frame(s, t) {
 }
 // eventi sonori (per gli effetti)
 function eventsOf(s) {
+  if (s.mode === 'montage') return montageEvents(s);
   const ev = [['boom', .05]];
   (s.x || []).forEach((_, i) => ev.push(['err', T.xStart + i * 1.1]));
   if (s.classic.type === 'chat') (s.classic.msgs || []).forEach((m) => ev.push(['tick', m.at]));
@@ -264,5 +266,88 @@ function eventsOf(s) {
   if (g.type === 'agenda') ev.push(['swish', T.gt + 2.4], ['ok', T.gt + 3.8]);
   (s.caps || []).forEach((_, i) => ev.push(['swish2', T.gt + i * 9 / s.caps.length]));
   ev.push(['whoosh', 16.85], ['chime', 17.25]);
+  return ev;
+}
+
+// ─── MONTAGGIO VELOCE (mode: 'montage') ─────────────────
+// Aggancio con contatore dei soldi persi, poi funzioni a raffica: ogni funzione
+// aggiunge euro al contatore in alto. Totale, confronto col prezzo e CTA.
+const M = { hookEnd: 2.5, f0: 3.0, fDur: 1.3, totA: 13.4, cta: 17.0 };
+const euro = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+function mHook(t, s) {
+  const k = eo(seg(t, .5, 2.2)), n = (s.lost || 2520) * k;
+  const shake = t > .05 && t < .35 ? Math.sin(t * 120) * 10 : 0;
+  const tickShake = t > .5 && t < 2.2 ? Math.sin(t * 70) * 3 : 0;
+  const out = seg(t, 2.35, M.hookEnd);
+  return `<div class="L" style="background:radial-gradient(900px 900px at 50% 62%,rgba(229,72,77,.35),transparent 70%),#07070c;opacity:${1 - out}">
+    <div class="hook" style="top:330px;transform:translateX(${shake}px) scale(${1.25 - .25 * back(seg(t, .05, .4))}) rotate(-2deg)">${hi(s.hook)}</div>
+    <div class="mcount" style="color:#ff5a5f;transform:translateX(${tickShake}px) scale(${1 + .04 * Math.sin(t * 20) * seg(t, .5, 2.2)});opacity:${seg(t, .4, .6)}">−${euro(n)} €</div>
+    <div class="msub" style="${popS(t, 1.1, 30)}">${hi(s.hookSub || 'al mese · te lo dimostro in [15 secondi] 👇')}</div></div>`;
+}
+function mFeature(tf, f, i) {
+  // tf: tempo dall'inizio di questa funzione
+  const kin = eo(seg(tf, 0, .28)), kout = seg(tf, M.fDur - .18, M.fDur);
+  const x = (1 - kin) * 1100 - kout * 1100;
+  const plusK = seg(tf, .45, .7), fly = eio(seg(tf, .85, 1.15));
+  return `<div class="mcard" style="transform:translateX(${x}px) rotate(${(1 - kin) * 6 - kout * 6}deg)">
+      <div class="mnum">${String(i + 1).padStart(2, '0')}</div>
+      <div class="mico">${f.icon}</div>
+      <div class="mttl">${hi(f.title)}</div>
+      <div class="mline">${hi(f.line)}</div>
+      ${f.chips ? `<div class="chips" style="justify-content:center">${f.chips.map((c, j) => `<span class="b" style="${popS(tf, .2 + j * .12, 14, .25)}">${esc(c)}</span>`).join('')}</div>` : ''}
+    </div>
+    <div class="mplus" style="opacity:${plusK * (1 - fly)};transform:translate(-50%,${-fly * 980}px) scale(${(.6 + .5 * back(plusK)) * (1 - .5 * fly)})">+${euro(f.euro)} €</div>`;
+}
+function mTop(t, s) {
+  // contatore in alto: cresce quando ogni "+€" arriva (fine del volo)
+  let sum = 0;
+  (s.features || []).forEach((f, i) => { const a = M.f0 + i * M.fDur + 1.0; sum += f.euro * eo(seg(t, a, a + .25)); });
+  const bump = (s.features || []).some((_, i) => { const a = M.f0 + i * M.fDur + 1.0; return t > a && t < a + .2; });
+  return `<div class="mtop" style="opacity:${seg(t, 2.9, 3.2)};transform:translateX(-50%) scale(${bump ? 1.08 : 1})"><span>SOLDI RECUPERATI AL MESE</span><b>+${euro(sum)} €</b></div>`;
+}
+function mDots(t, s) {
+  const n = (s.features || []).length, cur = Math.floor((t - M.f0) / M.fDur);
+  return `<div class="mdots">${Array.from({ length: n }, (_, i) => `<i class="${i < cur ? 'done' : i === cur ? 'on' : ''}"></i>`).join('')}</div>`;
+}
+function mTotal(tt, s) {
+  const total = (s.features || []).reduce((a, f) => a + f.euro, 0);
+  const k = eo(seg(tt, .2, 1.4));
+  return `<div class="col" style="top:430px;text-align:center">
+    <div class="lbl" style="font-size:40px;${popS(tt, 0, 30)}">${esc(s.totalLabel || 'Con GlowTech recuperi fino a')}</div>
+    <div class="big grad" style="font-size:190px;margin:10px 0 0;${popS(tt, .1, 40)}">+${euro(total * k)} €</div>
+    <div class="line" style="font-size:40px;${popS(tt, .3, 20)}">ogni mese</div>
+    <div class="card" style="margin-top:60px;${popS(tt, 1.5, 90)}"><div class="lbl" style="font-size:34px">GlowTech costa</div><div class="big" style="font-size:120px">${esc(s.price || '69 €')}<span style="font-size:44px;color:#9aa6c4"> /mese</span></div></div>
+    <div class="chips" style="justify-content:center;margin-top:10px">${(s.totalChips || []).map((c, j) => `<span class="g" style="${popS(tt, 2.2 + j * .35, 16)};font-size:38px;padding:16px 30px">${esc(c)}</span>`).join('')}</div></div>`;
+}
+function montageFrame(s, t) {
+  let out = '';
+  if (t < M.hookEnd + .05) out += mHook(t, s);
+  if (t > M.hookEnd - .05 && t < M.cta + .2) {
+    const op = seg(t, M.hookEnd - .05, M.hookEnd + .15) * (1 - seg(t, M.cta - .1, M.cta + .2));
+    let body = '';
+    const i = Math.floor((t - M.f0) / M.fDur);
+    const feats = s.features || [];
+    if (t >= M.f0 && i >= 0 && i < feats.length) body += mFeature(t - M.f0 - i * M.fDur, feats[i], i);
+    if (t < M.f0) body += `<div class="cap" style="top:820px;font-size:100px;${popS(t, M.hookEnd, 60, .3)}">${hi(s.bridge || 'Ecco cosa fa\n[GlowTech]')}</div>`;
+    if (t >= M.totA) body += mTotal(t - M.totA, s);
+    const topOp = 1 - seg(t, M.totA - .1, M.totA + .2);
+    out += `<div class="L gt" style="opacity:${op}">${gtBg(t)}<div class="tag gt" style="transform:translateX(-50%);opacity:${1 - topOp > .5 ? 1 : 0}">GLOWTECH</div>
+      ${t >= 2.9 ? `<div style="opacity:${topOp}">${mTop(t, s)}${t >= M.f0 ? mDots(t, s) : ''}</div>` : ''}${body}
+      <div class="demo" style="left:36px;right:auto">${esc(s.note || 'stima su un salone medio · dati di esempio')}</div></div>`;
+  }
+  // lampo bianco tra aggancio e funzioni
+  const fl = Math.max(0, 1 - Math.abs(t - M.hookEnd) / .12);
+  if (fl > 0) out += `<div class="L" style="background:#fff;opacity:${fl * .85}"></div>`;
+  if (t > M.cta - .1) out += `<div class="L gt" style="opacity:${seg(t, M.cta - .1, M.cta + .2)}">${ctaScene(t, s)}</div>`;
+  return out;
+}
+function montageEvents(s) {
+  const ev = [['boom', .05]];
+  for (let x = .55; x < 2.2; x += .12) ev.push(['tick', x]);
+  ev.push(['whoosh', M.hookEnd - .2], ['boom', M.hookEnd]);
+  (s.features || []).forEach((_, i) => { const a = M.f0 + i * M.fDur; ev.push(['swish', a], ['pop', a + .45], ['ok', a + 1.0]); });
+  ev.push(['whoosh', M.totA - .2], ['boom', M.totA + .1]);
+  for (let x = M.totA + .25; x < M.totA + 1.4; x += .1) ev.push(['tick', x]);
+  ev.push(['ok', M.totA + 1.5], ['ok', M.totA + 2.2], ['whoosh', 16.85], ['chime', 17.25]);
   return ev;
 }
